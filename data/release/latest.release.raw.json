@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 13213902,
       "digest": "sha256:d515c5b964a18c4475fa1df9f2f1a862ea11639688848953b7a62797ddef9d2b",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-01T01:13:17Z",
       "updated_at": "2026-12-01T01:13:18Z",
       "browser_download_url": "https://github.com/azizuysal/simtool/releases/download/v1.3.2/simtool_1.3.2_darwin_all.tar.gz"
