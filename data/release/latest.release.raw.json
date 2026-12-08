@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 299,
       "digest": "sha256:1435f2acf1e5f7ac7780a26fdfc45f53e1593b7195ac85b8ad8fc19347e457b7",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-01T01:13:17Z",
       "updated_at": "2026-12-01T01:13:17Z",
       "browser_download_url": "https://github.com/azizuysal/simtool/releases/download/v1.3.2/checksums.txt"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2721411,
       "digest": "sha256:b46c124c96e0ca94a4c74043d64d8ca65affeb1f74d18e17ae6cd4a8fa654868",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-01T01:13:17Z",
       "updated_at": "2026-12-01T01:13:17Z",
       "browser_download_url": "https://github.com/azizuysal/simtool/releases/download/v1.3.2/simtool_1.3.2_source.tar.gz"
