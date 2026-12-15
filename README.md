@@ -21,7 +21,7 @@ Total: **19,675** lines of code across **106** files in the top 5 languages.
 | Go | 19,578 | 1,566 | 2,341 | 96 |
 | Sh | 57 | 10 | 14 | 3 |
 | Makefile | 40 | 14 | 15 | 1 |
-| Markdown | 0 | 708 | 272 | 6 |
+| Markdown | 0 | 714 | 275 | 6 |
 
 ## Source
 
@@ -30,38 +30,38 @@ Total: **19,675** lines of code across **106** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.3.2` (2026-12-01)
-- **Last commit**: 2026-12-01
+- **Latest**: `v1.3.3` (2026-12-14)
+- **Last commit**: 2026-12-14
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 37 · **Forks**: 0 · **Open issues**: 0 · **Contributors**: 2
+- **Stars**: 38 · **Forks**: 0 · **Open issues**: 0 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 12 · **Merged PRs**: 7 · **Open PRs**: 2 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 128
+- **Releases**: 13 · **Merged PRs**: 9 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 137
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 1 | 2 | 0 | 0 | 3 |
-| last60d | 2026-10-15 | 2 | 4 | 2 | 0 | 0 | 8 |
-| 90d | 2026-09-15 | 2 | 4 | 2 | 0 | 0 | 9 |
-| last180d | 2026-06-17 | 4 | 7 | 2 | 0 | 0 | 16 |
-| 360d | 2025-12-19 | 6 | 7 | 2 | 0 | 0 | 48 |
-| last720d | 2024-12-24 | 12 | 7 | 2 | 0 | 0 | 128 |
+| 30d | 2026-11-15 | 2 | 3 | 0 | 0 | 0 | 7 |
+| last60d | 2026-10-16 | 3 | 6 | 0 | 0 | 0 | 12 |
+| 90d | 2026-09-16 | 3 | 6 | 0 | 0 | 0 | 13 |
+| last180d | 2026-06-18 | 5 | 9 | 0 | 0 | 0 | 20 |
+| 360d | 2025-12-20 | 7 | 9 | 0 | 0 | 0 | 52 |
+| last720d | 2024-12-25 | 13 | 9 | 0 | 0 | 0 | 137 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/azizuysal/simtool/releases/download/v1.3.2/checksums.txt) | 299 B | `other` |
-| [checksums.txt.sigstore.json](https://github.com/azizuysal/simtool/releases/download/v1.3.2/checksums.txt.sigstore.json) | 10.0 KiB | `other` |
-| [simtool_1.3.2_darwin_all.tar.gz](https://github.com/azizuysal/simtool/releases/download/v1.3.2/simtool_1.3.2_darwin_all.tar.gz) | 12.6 MiB | `native/darwin/x64` |
-| [simtool_1.3.2_darwin_all.tar.gz.cdx.json](https://github.com/azizuysal/simtool/releases/download/v1.3.2/simtool_1.3.2_darwin_all.tar.gz.cdx.json) | 54.1 KiB | `native/darwin/x64` |
-| [simtool_1.3.2_source.tar.gz](https://github.com/azizuysal/simtool/releases/download/v1.3.2/simtool_1.3.2_source.tar.gz) | 2.6 MiB | `native/unknown` |
+| [checksums.txt](https://github.com/azizuysal/simtool/releases/download/v1.3.3/checksums.txt) | 299 B | `other` |
+| [checksums.txt.sigstore.json](https://github.com/azizuysal/simtool/releases/download/v1.3.3/checksums.txt.sigstore.json) | 9.8 KiB | `other` |
+| [simtool_1.3.3_darwin_all.tar.gz](https://github.com/azizuysal/simtool/releases/download/v1.3.3/simtool_1.3.3_darwin_all.tar.gz) | 12.8 MiB | `native/darwin/x64` |
+| [simtool_1.3.3_darwin_all.tar.gz.cdx.json](https://github.com/azizuysal/simtool/releases/download/v1.3.3/simtool_1.3.3_darwin_all.tar.gz.cdx.json) | 56.6 KiB | `native/darwin/x64` |
+| [simtool_1.3.3_source.tar.gz](https://github.com/azizuysal/simtool/releases/download/v1.3.3/simtool_1.3.3_source.tar.gz) | 2.6 MiB | `native/unknown` |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for simtool lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T13:49:12Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:24:01Z._
