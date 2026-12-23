@@ -14,14 +14,14 @@ x install simtool
 
 ## 代码洞察
 
-合计: **19,675** 行代码（覆盖前 5 种语言、共 **106** 个文件）。
+合计: **19,692** 行代码（覆盖前 5 种语言、共 **106** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 19,578 | 1,566 | 2,341 | 96 |
+| Go | 19,595 | 1,566 | 2,343 | 96 |
 | Sh | 57 | 10 | 14 | 3 |
 | Makefile | 40 | 14 | 15 | 1 |
-| Markdown | 0 | 714 | 275 | 6 |
+| Markdown | 0 | 719 | 278 | 6 |
 
 ## 源代码
 
@@ -30,8 +30,8 @@ x install simtool
 
 ## 发布
 
-- **最新版本**: `v1.3.3` (2026-12-14)
-- **最近提交**: 2026-12-14
+- **最新版本**: `v1.3.4` (2026-12-23)
+- **最近提交**: 2026-12-23
 - **Release 含资产**: 5 个
 
 ## 流行度
@@ -40,28 +40,28 @@ x install simtool
 
 ## 累计统计
 
-- **发布数**: 13 · **已合并 PR**: 9 · **开放 PR**: 1 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 137
+- **发布数**: 14 · **已合并 PR**: 10 · **开放 PR**: 0 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 140
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 2 | 1 | 0 | 0 | 7 |
-| last60d | 2026-10-23 | 3 | 5 | 1 | 0 | 0 | 12 |
-| 90d | 2026-09-23 | 3 | 6 | 1 | 0 | 0 | 13 |
-| last180d | 2026-06-25 | 5 | 9 | 1 | 0 | 0 | 20 |
-| 360d | 2025-12-27 | 7 | 9 | 1 | 0 | 0 | 52 |
-| last720d | 2025-01-01 | 13 | 9 | 1 | 0 | 0 | 137 |
+| 30d | 2026-11-23 | 3 | 3 | 0 | 0 | 0 | 9 |
+| last60d | 2026-10-24 | 4 | 6 | 0 | 0 | 0 | 14 |
+| 90d | 2026-09-24 | 4 | 7 | 0 | 0 | 0 | 15 |
+| last180d | 2026-06-26 | 6 | 10 | 0 | 0 | 0 | 22 |
+| 360d | 2025-12-28 | 8 | 10 | 0 | 0 | 0 | 54 |
+| last720d | 2025-01-02 | 14 | 10 | 0 | 0 | 0 | 140 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/azizuysal/simtool/releases/download/v1.3.3/checksums.txt) | 299 B | `other` |
-| [checksums.txt.sigstore.json](https://github.com/azizuysal/simtool/releases/download/v1.3.3/checksums.txt.sigstore.json) | 9.8 KiB | `other` |
-| [simtool_1.3.3_darwin_all.tar.gz](https://github.com/azizuysal/simtool/releases/download/v1.3.3/simtool_1.3.3_darwin_all.tar.gz) | 12.8 MiB | `native/darwin/x64` |
-| [simtool_1.3.3_darwin_all.tar.gz.cdx.json](https://github.com/azizuysal/simtool/releases/download/v1.3.3/simtool_1.3.3_darwin_all.tar.gz.cdx.json) | 56.6 KiB | `native/darwin/x64` |
-| [simtool_1.3.3_source.tar.gz](https://github.com/azizuysal/simtool/releases/download/v1.3.3/simtool_1.3.3_source.tar.gz) | 2.6 MiB | `native/unknown` |
+| [checksums.txt](https://github.com/azizuysal/simtool/releases/download/v1.3.4/checksums.txt) | 299 B | `other` |
+| [checksums.txt.sigstore.json](https://github.com/azizuysal/simtool/releases/download/v1.3.4/checksums.txt.sigstore.json) | 9.6 KiB | `other` |
+| [simtool_1.3.4_darwin_all.tar.gz](https://github.com/azizuysal/simtool/releases/download/v1.3.4/simtool_1.3.4_darwin_all.tar.gz) | 12.9 MiB | `native/darwin/x64` |
+| [simtool_1.3.4_darwin_all.tar.gz.cdx.json](https://github.com/azizuysal/simtool/releases/download/v1.3.4/simtool_1.3.4_darwin_all.tar.gz.cdx.json) | 56.3 KiB | `native/darwin/x64` |
+| [simtool_1.3.4_source.tar.gz](https://github.com/azizuysal/simtool/releases/download/v1.3.4/simtool_1.3.4_source.tar.gz) | 2.6 MiB | `native/unknown` |
 
 ## 改进这些数据
 
@@ -72,4 +72,4 @@ simtool 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T06:29:56Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T05:47:12Z._

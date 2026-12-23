@@ -14,14 +14,14 @@ x install simtool
 
 ## Code insight
 
-Total: **19,675** lines of code across **106** files in the top 5 languages.
+Total: **19,692** lines of code across **106** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 19,578 | 1,566 | 2,341 | 96 |
+| Go | 19,595 | 1,566 | 2,343 | 96 |
 | Sh | 57 | 10 | 14 | 3 |
 | Makefile | 40 | 14 | 15 | 1 |
-| Markdown | 0 | 714 | 275 | 6 |
+| Markdown | 0 | 719 | 278 | 6 |
 
 ## Source
 
@@ -30,8 +30,8 @@ Total: **19,675** lines of code across **106** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.3.3` (2026-12-14)
-- **Last commit**: 2026-12-14
+- **Latest**: `v1.3.4` (2026-12-23)
+- **Last commit**: 2026-12-23
 - **Assets in release**: 5
 
 ## Popularity
@@ -40,28 +40,28 @@ Total: **19,675** lines of code across **106** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 9 · **Open PRs**: 1 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 137
+- **Releases**: 14 · **Merged PRs**: 10 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 140
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 2 | 1 | 0 | 0 | 7 |
-| last60d | 2026-10-23 | 3 | 5 | 1 | 0 | 0 | 12 |
-| 90d | 2026-09-23 | 3 | 6 | 1 | 0 | 0 | 13 |
-| last180d | 2026-06-25 | 5 | 9 | 1 | 0 | 0 | 20 |
-| 360d | 2025-12-27 | 7 | 9 | 1 | 0 | 0 | 52 |
-| last720d | 2025-01-01 | 13 | 9 | 1 | 0 | 0 | 137 |
+| 30d | 2026-11-23 | 3 | 3 | 0 | 0 | 0 | 9 |
+| last60d | 2026-10-24 | 4 | 6 | 0 | 0 | 0 | 14 |
+| 90d | 2026-09-24 | 4 | 7 | 0 | 0 | 0 | 15 |
+| last180d | 2026-06-26 | 6 | 10 | 0 | 0 | 0 | 22 |
+| 360d | 2025-12-28 | 8 | 10 | 0 | 0 | 0 | 54 |
+| last720d | 2025-01-02 | 14 | 10 | 0 | 0 | 0 | 140 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/azizuysal/simtool/releases/download/v1.3.3/checksums.txt) | 299 B | `other` |
-| [checksums.txt.sigstore.json](https://github.com/azizuysal/simtool/releases/download/v1.3.3/checksums.txt.sigstore.json) | 9.8 KiB | `other` |
-| [simtool_1.3.3_darwin_all.tar.gz](https://github.com/azizuysal/simtool/releases/download/v1.3.3/simtool_1.3.3_darwin_all.tar.gz) | 12.8 MiB | `native/darwin/x64` |
-| [simtool_1.3.3_darwin_all.tar.gz.cdx.json](https://github.com/azizuysal/simtool/releases/download/v1.3.3/simtool_1.3.3_darwin_all.tar.gz.cdx.json) | 56.6 KiB | `native/darwin/x64` |
-| [simtool_1.3.3_source.tar.gz](https://github.com/azizuysal/simtool/releases/download/v1.3.3/simtool_1.3.3_source.tar.gz) | 2.6 MiB | `native/unknown` |
+| [checksums.txt](https://github.com/azizuysal/simtool/releases/download/v1.3.4/checksums.txt) | 299 B | `other` |
+| [checksums.txt.sigstore.json](https://github.com/azizuysal/simtool/releases/download/v1.3.4/checksums.txt.sigstore.json) | 9.6 KiB | `other` |
+| [simtool_1.3.4_darwin_all.tar.gz](https://github.com/azizuysal/simtool/releases/download/v1.3.4/simtool_1.3.4_darwin_all.tar.gz) | 12.9 MiB | `native/darwin/x64` |
+| [simtool_1.3.4_darwin_all.tar.gz.cdx.json](https://github.com/azizuysal/simtool/releases/download/v1.3.4/simtool_1.3.4_darwin_all.tar.gz.cdx.json) | 56.3 KiB | `native/darwin/x64` |
+| [simtool_1.3.4_source.tar.gz](https://github.com/azizuysal/simtool/releases/download/v1.3.4/simtool_1.3.4_source.tar.gz) | 2.6 MiB | `native/unknown` |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for simtool lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:29:56Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:47:11Z._
