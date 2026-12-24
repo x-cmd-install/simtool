@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2721938,
       "digest": "sha256:5c7fdd7f8f76b8ab8acec91639e4cce37a70c9bd6247d302413949edfc9ed82a",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-23T04:03:53Z",
       "updated_at": "2026-12-23T04:03:53Z",
       "browser_download_url": "https://github.com/azizuysal/simtool/releases/download/v1.3.4/simtool_1.3.4_source.tar.gz"
