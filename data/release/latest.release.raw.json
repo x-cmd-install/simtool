@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 299,
       "digest": "sha256:4250181f43196e2217acf20f8f86992e71e641d2c4e91530730473c34b04e53a",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-23T04:03:54Z",
       "updated_at": "2026-12-23T04:03:54Z",
       "browser_download_url": "https://github.com/azizuysal/simtool/releases/download/v1.3.4/checksums.txt"
