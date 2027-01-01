@@ -46,12 +46,12 @@ Total: **19,692** lines of code across **106** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 3 | 3 | 1 | 0 | 0 | 6 |
-| last60d | 2026-11-01 | 4 | 6 | 1 | 0 | 0 | 14 |
-| 90d | 2026-10-02 | 4 | 7 | 1 | 0 | 0 | 15 |
-| last180d | 2026-07-04 | 6 | 10 | 1 | 0 | 0 | 22 |
-| 360d | 2026-01-05 | 8 | 10 | 1 | 0 | 0 | 54 |
-| last720d | 2025-01-10 | 14 | 10 | 1 | 0 | 0 | 140 |
+| 30d | 2026-12-02 | 2 | 3 | 1 | 0 | 0 | 6 |
+| last60d | 2026-11-02 | 4 | 6 | 1 | 0 | 0 | 14 |
+| 90d | 2026-10-03 | 4 | 7 | 1 | 0 | 0 | 15 |
+| last180d | 2026-07-05 | 6 | 10 | 1 | 0 | 0 | 22 |
+| 360d | 2026-01-06 | 8 | 10 | 1 | 0 | 0 | 54 |
+| last720d | 2025-01-11 | 14 | 10 | 1 | 0 | 0 | 140 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for simtool lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T05:59:11Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:29:08Z._
