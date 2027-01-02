@@ -1,0 +1,117 @@
+about:
+  description: "Terminal UI for browsing iOS simulators and Android emulators, apps, and files on macOS"
+  license: MIT
+  homepage: 
+  head: 6f8d520
+  archived: false
+  latestVersion: "v1.3.6"
+  latestRelease: "v1.3.6"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T05:50:55Z
+timeline:
+  created: 2025-06-09
+  lastCommit: 2027-01-02
+  lastVersion: 2027-01-02
+  lastRelease: 2027-01-02
+  lastPrerelease: 
+popularity:
+  star: 38
+  watcher: 0
+  fork: 0
+  release: 16
+  contributor: 2
+  pullRequest: 16
+  issue: 0
+language:
+  Go: 661677
+  Shell: 1970
+  Makefile: 1661
+totalBytes: 665308
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 4
+    mergedPR: 4
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 10
+  last60d:
+    since: 2026-11-03
+    release: 6
+    mergedPR: 7
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 18
+  last90d:
+    since: 2026-10-04
+    release: 6
+    mergedPR: 8
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 19
+  last180d:
+    since: 2026-07-06
+    release: 8
+    mergedPR: 11
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 26
+  last360d:
+    since: 2026-01-07
+    release: 10
+    mergedPR: 11
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 58
+  last720d:
+    since: 2025-01-12
+    release: 16
+    mergedPR: 11
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 146
+total:
+  release: 16
+  mergedPR: 11
+  openPR: 0
+  closedIssue: 0
+  openIssue: 0
+  commit: 146
+---
+path: /home/runner/.x-repo/github.com/azizuysal/simtool
+collectedAt: 2027-01-02T05:50:56Z
+loc:
+  Go:
+    code: 20273
+    comments: 1565
+    blanks: 2377
+    files: 96
+  Sh:
+    code: 52
+    comments: 10
+    blanks: 14
+    files: 3
+  Makefile:
+    code: 40
+    comments: 14
+    blanks: 15
+    files: 1
+  Markdown:
+    code: 0
+    comments: 734
+    blanks: 283
+    files: 6
+total:
+  code: 20520
+  comments: 2357
+  blanks: 2712
+  files: 106
+---
+
+---
