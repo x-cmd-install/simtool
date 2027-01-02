@@ -14,14 +14,14 @@ x install simtool
 
 ## Code insight
 
-Total: **19,692** lines of code across **106** files in the top 5 languages.
+Total: **20,365** lines of code across **106** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 19,595 | 1,566 | 2,343 | 96 |
-| Sh | 57 | 10 | 14 | 3 |
+| Go | 20,273 | 1,565 | 2,377 | 96 |
+| Sh | 52 | 10 | 14 | 3 |
 | Makefile | 40 | 14 | 15 | 1 |
-| Markdown | 0 | 719 | 278 | 6 |
+| Markdown | 0 | 734 | 283 | 6 |
 
 ## Source
 
@@ -30,8 +30,8 @@ Total: **19,692** lines of code across **106** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.3.4` (2026-12-23)
-- **Last commit**: 2026-12-23
+- **Latest**: `v1.3.6` (2027-01-02)
+- **Last commit**: 2027-01-02
 - **Assets in release**: 5
 
 ## Popularity
@@ -40,28 +40,28 @@ Total: **19,692** lines of code across **106** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 10 · **Open PRs**: 1 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 140
+- **Releases**: 16 · **Merged PRs**: 11 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 146
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 3 | 1 | 0 | 0 | 6 |
-| last60d | 2026-11-02 | 4 | 6 | 1 | 0 | 0 | 14 |
-| 90d | 2026-10-03 | 4 | 7 | 1 | 0 | 0 | 15 |
-| last180d | 2026-07-05 | 6 | 10 | 1 | 0 | 0 | 22 |
-| 360d | 2026-01-06 | 8 | 10 | 1 | 0 | 0 | 54 |
-| last720d | 2025-01-11 | 14 | 10 | 1 | 0 | 0 | 140 |
+| 30d | 2026-12-03 | 4 | 4 | 0 | 0 | 0 | 10 |
+| last60d | 2026-11-03 | 6 | 7 | 0 | 0 | 0 | 18 |
+| 90d | 2026-10-04 | 6 | 8 | 0 | 0 | 0 | 19 |
+| last180d | 2026-07-06 | 8 | 11 | 0 | 0 | 0 | 26 |
+| 360d | 2026-01-07 | 10 | 11 | 0 | 0 | 0 | 58 |
+| last720d | 2025-01-12 | 16 | 11 | 0 | 0 | 0 | 146 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/azizuysal/simtool/releases/download/v1.3.4/checksums.txt) | 299 B | `other` |
-| [checksums.txt.sigstore.json](https://github.com/azizuysal/simtool/releases/download/v1.3.4/checksums.txt.sigstore.json) | 9.6 KiB | `other` |
-| [simtool_1.3.4_darwin_all.tar.gz](https://github.com/azizuysal/simtool/releases/download/v1.3.4/simtool_1.3.4_darwin_all.tar.gz) | 12.9 MiB | `native/darwin/x64` |
-| [simtool_1.3.4_darwin_all.tar.gz.cdx.json](https://github.com/azizuysal/simtool/releases/download/v1.3.4/simtool_1.3.4_darwin_all.tar.gz.cdx.json) | 56.3 KiB | `native/darwin/x64` |
-| [simtool_1.3.4_source.tar.gz](https://github.com/azizuysal/simtool/releases/download/v1.3.4/simtool_1.3.4_source.tar.gz) | 2.6 MiB | `native/unknown` |
+| [checksums.txt](https://github.com/azizuysal/simtool/releases/download/v1.3.6/checksums.txt) | 299 B | `other` |
+| [checksums.txt.sigstore.json](https://github.com/azizuysal/simtool/releases/download/v1.3.6/checksums.txt.sigstore.json) | 9.5 KiB | `other` |
+| [simtool_1.3.6_darwin_all.tar.gz](https://github.com/azizuysal/simtool/releases/download/v1.3.6/simtool_1.3.6_darwin_all.tar.gz) | 12.9 MiB | `native/darwin/x64` |
+| [simtool_1.3.6_darwin_all.tar.gz.cdx.json](https://github.com/azizuysal/simtool/releases/download/v1.3.6/simtool_1.3.6_darwin_all.tar.gz.cdx.json) | 56.3 KiB | `native/darwin/x64` |
+| [simtool_1.3.6_source.tar.gz](https://github.com/azizuysal/simtool/releases/download/v1.3.6/simtool_1.3.6_source.tar.gz) | 2.6 MiB | `native/unknown` |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for simtool lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:29:08Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:51:00Z._
